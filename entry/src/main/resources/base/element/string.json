@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "value": "BodyFrame：HarmonyOS 7 ArkUI 示例",
+      "name": "module_desc"
+    },
+    {
+      "value": "BodyFrame 示例",
+      "name": "EntryAbility_desc"
+    },
+    {
+      "value": "BodyFrame",
+      "name": "EntryAbility_label"
+    }
+  ]
+}
